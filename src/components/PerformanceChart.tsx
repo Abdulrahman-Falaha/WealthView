@@ -26,7 +26,7 @@ export function PerformanceChart({ series }: { series: PerformancePoint[] }) {
   return (
     <Card
       title="Portfolio Performance"
-      subtitle="Simulated month-end values · illustrative only, not actual historical returns"
+      subtitle="Month-end portfolio value · return measured from first to last point shown"
       className="h-full"
       action={
         <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5" role="group" aria-label="Period">

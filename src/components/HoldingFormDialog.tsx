@@ -101,7 +101,7 @@ export function HoldingFormDialog({ initial, existingTickers, onSave, onClose }:
         ))}</div>
         {field('quantity', 'Quantity', <input className={input} type="number" min="0" step="any" inputMode="decimal" value={form.quantity} onChange={(e) => set('quantity', e.target.value)} />)}
         {field('avgPrice', 'Avg. purchase price ($)', <input className={input} type="number" min="0" step="any" inputMode="decimal" value={form.avgPrice} onChange={(e) => set('avgPrice', e.target.value)} />)}
-        <div className="col-span-2 sm:col-span-1">{field('currentPrice', 'Current price ($, simulated)', <input className={input} type="number" min="0" step="any" inputMode="decimal" value={form.currentPrice} onChange={(e) => set('currentPrice', e.target.value)} />)}</div>
+        <div className="col-span-2 sm:col-span-1">{field('currentPrice', 'Current price ($)', <input className={input} type="number" min="0" step="any" inputMode="decimal" value={form.currentPrice} onChange={(e) => set('currentPrice', e.target.value)} />)}</div>
         <div className="col-span-2 flex items-end sm:col-span-1">
           <p className="w-full rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-500">
             Market value: <span className="tabular font-semibold text-slate-900">{preview === null ? '—' : formatCurrency(preview)}</span>

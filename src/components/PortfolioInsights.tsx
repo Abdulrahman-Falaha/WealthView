@@ -1,5 +1,6 @@
 import { AlertTriangle, CheckCircle2, Info } from 'lucide-react';
 import type { Insight } from '../types/portfolio';
+import { THRESHOLDS } from '../lib/insights';
 import { Card } from './Card';
 
 export function PortfolioInsights({ insights }: { insights: Insight[] }) {
@@ -37,7 +38,7 @@ export function PortfolioInsights({ insights }: { insights: Insight[] }) {
       )}
       <p className="mt-4 flex gap-1.5 text-[11px] leading-relaxed text-slate-500">
         <Info size={13} className="mt-px shrink-0" />
-        Simple rule-based checks for illustration only. Not a professional risk assessment or investment advice.
+        Thresholds: technology &gt; {THRESHOLDS.techConcentration}%, equities &gt; {THRESHOLDS.equityAllocation}%, cash &lt; {THRESHOLDS.minCash}%, single holding &gt; {THRESHOLDS.singleHolding}% of portfolio value.
       </p>
     </Card>
   );

@@ -1,4 +1,4 @@
-import { CalendarDays, FlaskConical, UserRound } from 'lucide-react';
+import { CalendarDays, Landmark, UserRound } from 'lucide-react';
 import type { Client } from '../types/portfolio';
 import { formatDate } from '../lib/format';
 
@@ -28,8 +28,8 @@ export function Header({ client, asOf }: { client: Client; asOf: string }) {
         <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-slate-600">
           <CalendarDays size={14} /> Last updated {formatDate(asOf)}
         </span>
-        <span className="inline-flex items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5 font-medium text-amber-800">
-          <FlaskConical size={14} /> Simulated data · not live prices
+        <span className="inline-flex items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-3 py-1.5 font-medium text-blue-800">
+          <Landmark size={14} /> Base currency USD
         </span>
       </div>
     </header>

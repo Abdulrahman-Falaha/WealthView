@@ -18,11 +18,12 @@ const td = 'whitespace-nowrap px-3 py-3 tabular';
 
 export function HoldingsTable({ holdings, onAdd, onEdit, onDelete, onReset }: Props) {
   const sorted = [...holdings].sort((a, b) => b.marketValue - a.marketValue);
+  const totalValue = holdings.reduce((sum, h) => sum + h.marketValue, 0);
 
   return (
     <Card
       title="Portfolio Holdings"
-      subtitle="Prices are simulated and not live market data"
+      subtitle={`${holdings.length} ${holdings.length === 1 ? 'position' : 'positions'} · sorted by market value · ${formatCurrency(totalValue)} total`}
       action={
         <button className={btnPrimary} onClick={onAdd}>
           <Plus size={16} /> Add holding
