@@ -77,7 +77,7 @@ export default function App() {
           </div>
 
           <footer className="pb-4 text-center text-xs text-slate-400">
-            WealthView demo · Fictional client and simulated prices for illustration only · Not investment advice
+            WealthView demo · Fictional client and simulated prices for illustration only.
           </footer>
         </div>
       </main>
